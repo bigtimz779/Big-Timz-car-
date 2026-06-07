@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "hj-5Ps1FR1UAi4GSYolHi"
+uri = "file://artifacts/vehiclespot/public/hero-car.png"
+type = "image"
+title = "Hero luxury car in showroom"
+
+[[generated]]
+id = "U_EGMVI_0PGjsEgD18RPY"
+uri = "file://artifacts/vehiclespot/public/dealership.png"
+type = "image"
+title = "Premium dealership exterior"
